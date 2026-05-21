@@ -1,0 +1,30 @@
+@use '../../styles/variables' as *;
+
+.switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.95rem;
+}
+
+.input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: $color-primary;
+  cursor: pointer;
+
+  &:disabled {
+    cursor: default;
+  }
+}
+
+.label {
+  color: $color-text;
+}
+
+.hint {
+  color: #666;
+  font-weight: 400;
+}

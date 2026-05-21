@@ -1,0 +1,16 @@
+@use './variables' as *;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-family;
+  background: $color-bg;
+  color: $color-text;
+}
+
+#root {
+  min-height: 100vh;
+}

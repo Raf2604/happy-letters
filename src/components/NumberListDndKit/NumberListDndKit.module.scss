@@ -1,0 +1,12 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.listDragging {
+  touch-action: none;
+  overscroll-behavior: contain;
+  cursor: grabbing;
+}

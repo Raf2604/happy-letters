@@ -1,0 +1,20 @@
+@use './variables' as *;
+
+@mixin number-block {
+  width: $block-width;
+  height: $block-height;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+@mixin section-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
